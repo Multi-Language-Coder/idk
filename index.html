@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Helicopter Parenting Ruins Childhood</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <style>
+        .collapsable {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        .collapsable-header {
+            padding: 12px 15px;
+            background-color: #f8f9fa;
+            cursor: pointer;
+            user-select: none;
+            font-weight: 500;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .collapsable-header:hover {
+            background-color: #e9ecef;
+        }
+
+        .collapsable-header::before {
+            content: "▼";
+            display: inline-block;
+            transition: transform 0.3s ease;
+            margin-right: 10px;
+        }
+
+        .collapsable-header.collapsed::before {
+            transform: rotate(-90deg);
+        }
+
+        .collapsable-content {
+            padding: 15px;
+            max-height: 2000px;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .collapsable-content.collapsed {
+            max-height: 0;
+            padding: 0 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container mt-5">
+        <h1 class="mb-4 text-center">How Helicopter Parenting Ruins Childhood</h1>
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Personal Interview</h5>
+                <p class="card-text">Interviewer - Boubacar Thiam</p>
+                <p class="card-text">Interviewee - Ruth Hoi</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0"
+                        aria-valuemax="100"></div>
+                </div>
+                <div class="d-flex justify-content-between">
+                    <span id="currentTime">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+                <div class="mt-3 text-center">
+                    <button id="prevBtn" class="btn btn-secondary"><i class="fas fa-step-backward"></i></button>
+                    <button id="playPauseBtn" class="btn btn-primary"><i class="fas fa-play"></i></button>
+                    <button id="nextBtn" class="btn btn-secondary"><i class="fas fa-step-forward"></i></button>
+                </div>
+                <div class="collapsable">
+                    <div class="collapsable-header collapsed">Transcript of the interview:</div>
+                    <div class="collapsable-content collapsed">
+                        <p class="mt-2">What happened? Okay, so, my experience with helicopter parents, right? Yeah. I
+                            feel
+                            like it really affects who I am this person, by my personality. I think I'm very distant,
+                            maybe
+                            distant people, 'cause they don't let me, um, like, go out. Let say, like, go out,
+                            communicate
+                            with friends outside of school. So, like, that makes me feel, like, left out, you know what
+                            I
+                            mean? Like, left out, and, like, not really, um, with them, I guess, of, like, included. I
+                            don't
+                            feel into it, right? Something that affects me, I have a lot of, like, like, like, I tell
+                            your
+                            self, like, social anxiety, I guess? Social anxiety, or, like, kind of the need to, like,
+                            kind
+                            of hold back, like, oh, I wasn't there, so, like, I shouldn't be involved in myself in that.
+                            So
+                            I feel like that's one thing when it comes to, um, who I am. Also, like, like I said, I have
+                            a
+                            lot of anxiety, because of it, because, like, I feel anxious about, like, oh, what if I do
+                            this
+                            wrong? Or, like, my grace, especially I have a lot of academic pressure. So I feel like that
+                            kind of that really affects me like I feel like I kind of make that my whole. Like, oh,
+                            everything is dedicated to my grades. I feel like that makes me very limited. Like, I have
+                            more
+                            potential, like, but I feel like this is my parents. Parents always, like, get good grades.
+                            Do
+                            this, you have to be this, that, like, affects, yeah, like, overall. Um, how I am, you know?
+                            Oh.
+                            What else? Do you have any follow up questions? Uh, how... How did, how did, uh, all of
+                            this...
+                            How did your parents start all of this? Oh, sorry. So, I don't know. I mean, it's kind of a
+                            long
+                            story. Because I have an uncle who went to school here. And he was telling my parents about
+                            the
+                            wrist and everything, and my mom, she really agreed with it. So she started, like,
+                            everything,
+                            she started being more straight. As, like, I ordered chefs, like, the moisture she became.
+                            She,
+                            like, she barely let me go out, even though I'm older. She kind of, like, treats me like a
+                            little kid, you know? Like, I have to ask her permission to do things. I can't even go out
+                            by
+                            myself. She has to always be there, and I feel like that limits my feet off. As a person,
+                            like,
+                            I should be able to, you know, seek opportunities, like, connect with people. Have friends,
+                            you
+                            know? And then, so, yeah, that's how it started. But, like, right now, it's, like, the exact
+                            same. It's not worse than how I was when I was younger. Yeah, when I was young, it was
+                            really
+                            bad like I don't know. She's like, she barely. Yeah, she didn't let me go with my friends.
+                            Like,
+                            you know, like, middle school? Like, back in beginning of middle school, you know, when
+                            you're
+                            transitioning? I feel like she was not already to, like, like, I guess, kind of the oldest.
+                            She
+                            wasn't really late to, like, let me go. And so she treated me like my younger sibling.
+                            Just...
+                            sorry. Just, like, controlling, you know? Acting like I can't, I don't have a game. Let me
+                            see.
+                            Like, um... Oh, not too. Like, she's not gonna be, like, doing things that I want, always
+                            what
+                            she wants. And what about your father? Because... Because I'm talking about my blah, blah.
+                            Okay.
+                            Yes, father, like, he agrees with my mom. But, like, he doesn't, like, he's more lenient. I
+                            feel
+                            like it's mostly my mom, if that makes sense. Mostly my mom, my uncle. But my dad, he's more
+                            money, and, like, he sometimes he's even, like, disagrees, but he doesn't really have much
+                            power, cause it's, like, my mom. It's like, everything is up to my mom, you know what I
+                            mean?
+                            So... So, yeah, that's my This is me. I know some people, it's, like, both parents, some is,
+                            like, one parent. Yeah, so... That my serious... Oh, you did that. I feel like... just
+                            mostly
+                            that overall, like, how I feel, I often feel very, like... just, like, limited. Like, I
+                            don't
+                            know, I use that word a lot, but I feel very limited. really describes how I feel, like,
+                            it's
+                            literally, like, can't, you can never go out. I can never hang out with my friends. And I
+                            always
+                            get, like, I feel like helicopter friends. I always get scolded for, like, little mistakes,
+                            you
+                            know? I feel like that makes me, like, very insecure, like, oh, like, what if I do this
+                            wrong?
+                            That kind of builds up my anxiety. You know what I mean? As a kid? Yeah. So, like, now, too,
+                            like, that's why I'm always scared to go on stage or, like, go in front of people. What if I
+                            do
+                            a tiny mistake? What if I get screwed? Because I'm used to that, you know, as a kid, I'm
+                            used to
+                            that type of, uh, response. for whatever I do. And I'm expected to be the best, too, you
+                            know,
+                            like, if I get second place, like, if there's competitions or anything, I always expect to
+                            get
+                            first. I usually do, right? 'Cause I work hard. Like, that, uh, that's also pressured to
+                            always
+                            be the best, and, like, always, um, just be up there. Like, if I get average or lower, I
+                            feel
+                            like it's very, they get, they're very unhappy, and they, like, kind of... They're judged.
+                            They're like, Oh, you could have done better. Like, you should have said anymore. Like, you
+                            got... It's a... Uh, yeah, I guess that's all. Yeah, so... Yeah, more than casting later on,
+                            but
+                            sorry, I just, like... Yeah.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <h3 class="mt-4 text-center">Effects of Helicopter Parenting</h3>
+            <p class="text-center">The interview (Shown above) and <a style="color:brown;"
+                    href="https://www.fau.edu/thrive/students/thrive-thursdays/impact_of_helicopter_parenting/">This
+                    Source</a> demonstrates how helicopter parenting can lead to anxiety, low self-esteem and a lack of
+                independence as these types of parents will move any problems their child faces out of their way, which
+                also coins another term called <b>"Bulldozer Parents"</b>.</p>
+            <p class="text-center">These effects will negatively impact the
+                child as they enter the work force or have other activities in life that require independence and
+                experience which victims of Helicopter Parents don't have(Ex: Starting a business, managing finances,
+                etc.)</p>
+        </div>
+        <div class="container">
+            <h3 class="mt-4 text-center">Helicopter Parenting Explained</h3>
+            <p class="text-center">Helicopter parenting is a style of parenting where parents are overly involved in
+                their
+                children's lives, which often leaves the children feeling controlled and lacking of the skills to be
+                independent.</p>
+            <p class="text-center"></p>
+        </div>
+    </div>
+    <script src="audio-player.js"></script>
+    <script>
+        document.querySelectorAll('.collapsable-header').forEach(header => {
+            header.addEventListener('click', () => {
+                header.classList.toggle('collapsed');
+                header.nextElementSibling.classList.toggle('collapsed');
+            });
+        });
+    </script>
+</body>
+
+</html>
